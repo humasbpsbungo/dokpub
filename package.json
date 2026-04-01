@@ -1,0 +1,14 @@
+{
+  "name": "dokpub",
+  "version": "1.0.0",
+  "description": "Document social media posts to database with screenshot capture",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "@imagekit/nodejs": "^7.3.0",
+    "@neondatabase/serverless": "^0.9.0",
+    "@netlify/functions": "^2.6.0"
+  }
+}
